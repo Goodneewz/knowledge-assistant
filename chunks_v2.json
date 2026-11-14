@@ -73,5 +73,25 @@
     "id": "10_catering-0",
     "source": "10_catering.txt",
     "text": "Mama Tee's Bakery - Catering for Events: We cater events for 30 guests or more. The minimum catering order is N150,000. Please book at least 14 days ahead. A tasting session costs N5,000, and this amount is deducted from your final bill if you book with us. Setup is included for events inside Lagos."
+  },
+  {
+    "id": "11_how_to_order-0",
+    "source": "11_how_to_order.txt",
+    "text": "Mama Tee's Bakery - How to Order: Customers can place orders through WhatsApp or by visiting the shop. When ordering, customers should provide the items they want, quantities, their preferred collection date and time, and any special requirements for custom cakes."
+  },
+  {
+    "id": "11_how_to_order-1",
+    "source": "11_how_to_order.txt",
+    "text": "The bakery will confirm the order, total price, and collection arrangements. Custom cake orders can be collected during opening hours. Delivery within Lagos can be requested when you order."
+  },
+  {
+    "id": "12_services-0",
+    "source": "12_services.txt",
+    "text": "Mama Tee's Bakery - Services: We offer meat pies, sausage rolls, chin chin, zobo, cupcakes, and birthday cakes. Custom cake orders and fondant decorations are available. We cater events for 30 guests or more. We deliver within Lagos only."
+  },
+  {
+    "id": "12_services-1",
+    "source": "12_services.txt",
+    "text": "We do not offer event planning, ushers, servers, or drink delivery."
   }
 ]
