@@ -1,12 +1,16 @@
+from pathlib import Path
+
 from fastapi import FastAPI
+from fastapi.responses import FileResponse
 from rag import answer
 
+BASE = Path(__file__).parent
 app = FastAPI()
 
 
 @app.get("/")
 def home():
-    return {"message": "hello"}
+    return FileResponse(BASE / "index.html")
 
 
 @app.get("/ask")
