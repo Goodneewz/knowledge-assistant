@@ -1,3 +1,4 @@
+import re
 from pathlib import Path
 
 from fastapi import FastAPI
@@ -15,4 +16,8 @@ def home():
 
 @app.get("/ask")
 def ask(question: str):
-    return {"question": question, "answer": answer(question)}
+    raw = answer(question)
+    groups = re.findall(r"\[([^\]]+)\]", raw)
+    sources = list(dict.fromkeys(s.strip() for g in groups for s in g.split(",")))
+    clean = re.sub(r"\s*\[[^\]]*\]", "", raw).strip()
+    return {"question": question, "answer": clean, "sources": sources}
