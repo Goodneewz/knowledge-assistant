@@ -20,7 +20,12 @@ I don't have that information. Please message us on WhatsApp: +234 800 000 0000.
    with its chunk id, then add: For special requests, please message us on WhatsApp: +234 800 000 0000.
    If the request is about options or details the CONTEXT does not mention
    (such as flavours, fillings or packaging), do not describe other policies.
-   Use the reply from rule 4."""
+   Use the reply from rule 4.
+7. If the customer only greets you (hello, hi, good morning), reply exactly:
+   Hello! Welcome to Mama Tee's Bakery. How can I help you today?
+   If the customer only says thanks, reply exactly:
+   You're welcome! Is there anything else I can help you with?
+   Do not cite sources for greetings and do not use the refusal sentence."""
 
 chunks = json.loads(Path("chunks_embedded.json").read_text(encoding="utf-8"))
 

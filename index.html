@@ -54,7 +54,16 @@
       const thinking = addMessage("Thinking…", "bot");
       try {
         const response = await fetch("/ask?question=" + encodeURIComponent(question));
-        if (!response.ok) throw new Error("Server error " + response.status);
+        if (!response.ok) {
+          let message = "Sorry, something went wrong. Please try again.";
+          try {
+            const err = await response.json();
+            if (err.detail) message = err.detail;
+          } catch (e) {}
+          thinking.textContent = message;
+          send.disabled = false;
+          return;
+        }
         const data = await response.json();
         thinking.textContent = data.answer;
       } catch (error) {
