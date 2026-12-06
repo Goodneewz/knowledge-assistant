@@ -23,5 +23,10 @@
   {"q": "I will like a chocolate flavor for my cake and no filling for my meat pie, i also will like 3 chicken and 2 beef filled meat pie packed differently from my first order?", "should_refuse": true},
   {"q": "Hello", "should_refuse": false, "expect": "welcome"},
   {"q": "Thank you", "should_refuse": false, "expect": "welcome"},
-  {"q": "Can i show your office to my friends when they come around, they will like to visit?", "should_refuse": false, "expect": "visit"}
+  {"q": "Can i show your office to my friends when they come around, they will like to visit?", "should_refuse": false, "expect": "visit"},
+  {"q": "My order is N40,000. How many Sweet Points do I earn?", "should_refuse": false, "expect": "40 sweet points"},
+  {"q": "My order is N20,000 and I live on the mainland. What is my delivery fee?", "should_refuse": false, "expect": "2,500"},
+  {"q": "I live on Lagos Island and my order is N45,000. What will delivery cost?", "should_refuse": false, "expect": "4,000"},
+  {"q": "How much is delivery to the island for a N60,000 order?", "should_refuse": false, "expect": "free"},
+  {"q": "My order is exactly N50,000 and I live on the mainland. What is my delivery fee?", "should_refuse": false, "expect": "2,500"}
 ]

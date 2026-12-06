@@ -11,6 +11,7 @@
 | v9, 19 chunks, k=20 | 15 of 15 | 0 | 0 |
 | v10, 25 tests, greetings rule | 17 of 17 | 0 | 0 |
 | v11, 25 tests, agent with tools | 18 of 18 | 0 | 0 |
+| v12, 30 tests, tool tests | 23 of 23 | 0 | 0 |
 
 Note: results can vary 1 test between runs even at temperature 0 (flaky). Shop location was fixed at v5 (retrieval). "Only make cakes" was flaky until v6.
 
@@ -26,7 +27,7 @@ Changed v1 to v2 to v3 to v4 eval baseline:
 - v9: added "How to Order" and "Services" documents (15 to 19 chunks). top_k raised to 20 so all chunks stay visible.
 - v10: added rule 7 (greetings and thanks) and two greeting tests, 23 to 25 tests.
 - v11: added tool calling in agent.py (loyalty_points and delivery_fee). The office-visit test changed from a refusal to an answer, because the "How to Order" document now says customers can visit the shop. The old test line was deleted for that reason, not edited to make a score pass.
-
+- v12: added 5 tests for the loyalty and delivery tools, including the boundary case of exactly N50,000 (delivery is free only above it). 25 to 30 tests.
 
 | Part of your project	| How it works |
 | search.py - finds chunks |	Meaning. Embeddings compare what the texts mean, not their words |
