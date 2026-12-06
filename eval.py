@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 from rag import answer
+from agent import answer_with_tools as answer
 import time
 
 REFUSAL = "I don't have that information"
@@ -25,6 +26,6 @@ for t in tests:
     if key not in ("correct_answer", "correct_refusal"):
         print("   REPLY:", reply)
     print(key, "|", t["q"])
-    time.sleep(4)
+    time.sleep(3)
 
 print(counts)

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse
-from rag import answer
+from agent import answer_with_tools as answer
 
 BASE = Path(__file__).parent
 app = FastAPI()
